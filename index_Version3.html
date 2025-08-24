@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RWF Police Reports — Privacy & Support</title>
+  <style>
+    :root { --bg:#0a1224; --panel:#0f1b39; --panel2:#111c36; --text:#eaf0ff; --muted:#a8b4d6; --accent:#e5c76b; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--text);} 
+    header { padding:48px 16px 28px;
+      background: radial-gradient(1200px 420px at 85% -10%, rgba(229,199,107,0.25), transparent 70%),
+                  linear-gradient(180deg,var(--panel),var(--bg)); text-align:center; border-bottom:1px solid rgba(255,255,255,.06);} 
+    header h1 { margin:0 0 8px; font-size:40px; }
+    header p { margin:0; color:var(--muted);} 
+    nav { text-align:center; padding:14px 0 0; }
+    nav .tab { color:var(--accent); text-decoration:none; margin:0 10px; cursor:pointer; padding:8px 12px; border-radius:8px; display:inline-block; }
+    nav .tab[aria-selected="true"] { background: rgba(229,199,107,0.08); box-shadow: 0 0 0 1px rgba(229,199,107,0.06) inset; }
+    .wrap { max-width:940px; margin:0 auto; padding:28px 16px 48px; }
+    .card { background:#111c36; border:1px solid rgba(255,255,255,.06); border-radius:14px; padding:20px; margin:14px 0; }
+    h2 { margin:0 0 10px; font-size:22px; }
+    h3 { margin:6px 0 8px; font-size:18px; }
+    p,li { line-height:1.6; }
+    .muted { color:var(--muted);} 
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .footer { color:var(--muted); text-align:center; font-size:13px; padding:24px 0 16px; }
+
+    /* Panels */
+    .panel { display:none; }
+    .panel[aria-hidden="false"] { display:block; animation:fadeIn .18s ease; }
+    @keyframes fadeIn { from { opacity:0; transform: translateY(6px);} to { opacity:1; transform:none;} }
+
+    /* Small utilities */
+    @media (max-width:520px){
+      header h1 { font-size:28px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>RWF Police Reports</h1>
+    <p>Privacy Policy & Support — Effective August 23, 2025</p>
+    <nav role="tablist" aria-label="Primary">
+      <a href="#privacy" class="tab" role="tab" id="tab-privacy" aria-controls="panel-privacy" aria-selected="false">Privacy Policy</a>
+      <a href="#support" class="tab" role="tab" id="tab-support" aria-controls="panel-support" aria-selected="false">Support</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <!-- Privacy Panel -->
+    <section id="panel-privacy" class="panel" role="tabpanel" aria-labelledby="tab-privacy" aria-hidden="true">
+      <section class="card">
+        <h2>Who we are</h2>
+        <p><strong>RWF Police Reports</strong> is owned and operated by <strong>Noel Constantine Gray</strong>. Contact: <a href="mailto:thisisnoelgrayjr@outlook.com">thisisnoelgrayjr@outlook.com</a>.</p>
+        <p class="muted">RWF Police Reports is a private drafting tool and is not affiliated with any law enforcement agency.</p>
+      </section>
+
+      <section class="card">
+        <h2>Summary</h2>
+        <ul>
+          <li>Settings and drafts are stored on your device.</li>
+          <li>Your AI provider key (if used) is stored in the iOS Keychain.</li>
+          <li>No ads. We do not sell personal data.</li>
+          <li>Only text you submit with AI Assist is transmitted to your provider.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Data we collect</h2>
+        <h3>On‑device data</h3>
+        <ul>
+          <li>Draft content you type or paste.</li>
+          <li>Preferences (report type, time format, formatting).</li>
+          <li>AI provider API key (stored in Keychain).</li>
+        </ul>
+        <h3>Data sent when using AI Assist (optional)</h3>
+        <ul>
+          <li>Selected report text or prompts you submit.</li>
+          <li>Minimal technical data required to process requests.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Use of data</h2>
+        <ul>
+          <li>Format and assist drafting of reports per your selections.</li>
+          <li>Send text to your configured AI provider only when you request AI Assist.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Third‑party services</h2>
+        <p>AI Assist uses the provider you configure. Your key is stored locally and used to authenticate your requests. We do not use advertising SDKs.</p>
+      </section>
+
+      <section class="card">
+        <h2>Security</h2>
+        <ul>
+          <li>API keys stored in Keychain; no key logging in Release builds.</li>
+          <li>We follow platform best practices; no method is 100% secure.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Retention</h2>
+        <p>Drafts and settings remain on your device until reset or uninstall. AI provider retention is governed by that provider.</p>
+      </section>
+
+      <section class="card">
+        <h2>Your choices</h2>
+        <ul>
+          <li>Don’t use AI Assist if you don’t want text transmitted.</li>
+          <li>Reset the app’s settings and clear drafts in Settings.</li>
+          <li>Delete the app to remove local data.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Children’s privacy</h2>
+        <p>Not directed to children under 13. We do not knowingly collect data from children under 13.</p>
+      </section>
+
+      <section class="card">
+        <h2>Changes</h2>
+        <p>We may update this policy and will adjust the effective date above accordingly.</p>
+      </section>
+
+      <section class="card">
+        <h2>Contact</h2>
+        <p>Email <a href="mailto:thisisnoelgrayjr@outlook.com">thisisnoelgrayjr@outlook.com</a> with privacy questions.</p>
+      </section>
+    </section>
+
+    <!-- Support Panel -->
+    <section id="panel-support" class="panel" role="tabpanel" aria-labelledby="tab-support" aria-hidden="true">
+      <section class="card">
+        <h2>RWF Police Reports Support</h2>
+        <p>Help, troubleshooting, and contact information</p>
+      </section>
+
+      <section class="card">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:thisisnoelgrayjr@outlook.com">thisisnoelgrayjr@outlook.com</a></p>
+        <p class="muted">Typical response time: 1–2 business days.</p>
+      </section>
+
+      <section class="card">
+        <h2>FAQ</h2>
+        <h3>Do I need an account?</h3>
+        <p>No account is required. You can draft reports immediately.</p>
+        <h3>Where is my API key stored?</h3>
+        <p>Your AI provider key is stored locally on your device in iOS Keychain. It is not uploaded by the app.</p>
+        <h3>How do I switch between Regular, Initial, and Affidavit?</h3>
+        <p>From the home screen, choose the report type. Initial uses “listed”; Regular uses actual; Affidavit focuses on probable cause.</p>
+      </section>
+
+      <section class="card">
+        <h2>Troubleshooting</h2>
+        <h3>API key isn’t saving</h3>
+        <ol>
+          <li>Open <strong>Settings → AI</strong> and re‑enter your key.</li>
+          <li>Update to the latest app version.</li>
+          <li>Restart the app. If it persists, email support with steps to reproduce.</li>
+        </ol>
+        <h3>Audio/siren not playing</h3>
+        <ul>
+          <li>Check the device Silent switch and in‑app audio settings.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Data & Privacy</h2>
+        <p>Drafts and settings stay on your device. If you use AI Assist, only the text you submit is sent to your selected provider.</p>
+        <p><a href="#privacy">View our Privacy Policy</a></p>
+      </section>
+
+      <section class="card">
+        <h2>Legal</h2>
+        <p>RWF Police Reports is a private drafting tool and is not affiliated with any law enforcement agency.</p>
+        <p class="muted">© 2025 Noel Constantine Gray • RWF Police Reports. All rights reserved.</p>
+      </section>
+    </section>
+
+    <div class="footer">© 2025 Noel Constantine Gray • RWF Police Reports. All rights reserved.</div>
+  </main>
+
+  <script>
+    (function(){
+      const tabs = document.querySelectorAll('.tab');
+      const panels = {
+        privacy: document.getElementById('panel-privacy'),
+        support: document.getElementById('panel-support')
+      };
+
+      function showPanel(name){
+        if (!panels[name]) name = 'privacy';
+        Object.keys(panels).forEach(k=>{
+          const el = panels[k];
+          const hidden = (k !== name);
+          el.setAttribute('aria-hidden', hidden ? 'true' : 'false');
+        });
+        tabs.forEach(t=>{
+          const href = t.getAttribute('href') || '';
+          const key = href.replace('#','') || 'privacy';
+          const selected = (key === name);
+          t.setAttribute('aria-selected', selected ? 'true' : 'false');
+        });
+      }
+
+      tabs.forEach(t=>{
+        t.addEventListener('click', function(e){
+          e.preventDefault();
+          const target = (this.getAttribute('href') || '').replace('#','') || 'privacy';
+          showPanel(target);
+          if (history && history.replaceState) history.replaceState(null, '', '#'+target);
+        });
+      });
+
+      const initial = (location.hash && location.hash.replace('#','')) || 'privacy';
+      showPanel(initial);
+
+      window.addEventListener('hashchange', ()=>{
+        const name = location.hash.replace('#','') || 'privacy';
+        showPanel(name);
+      });
+    })();
+  </script>
+</body>
+</html>
